@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      background-color: rgb(235, 235, 235);
+}
+.head{
+    
+    display: flex;
+    justify-content: center; 
+     height: 20vh;
+    width: 100%;
+    background-color: black;
+   align-items: center;
+    color: whitesmoke;
+}
+
+.head-2 h1{
+    font-size: 4rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.head-2 p{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-transform: capitalize;
+    font-size: 1rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.about-me{
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background-color: rgb(255, 255, 255);
+    color: black;
+     margin-left: 10%;
+    margin-right: 10%;
+}
+.center{
+max-height:300px ;
+margin: 2rem; 
+
+  
+}
+ h1{
+      display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-size: 3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.about-me p{
+    margin-top: 2rem;
+    text-wrap: left;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.8px;
+
+}
+
+.xyz{
+     margin-top: 5rem;
+    min-height: 300px;
+    height: auto;
+    text-transform: uppercase;
+    background-color: rgb(127, 217, 217);
+    color: black;
+    margin-left: 10%;
+    margin-right: 10%;
+    
+}
+.abc{
+    margin-top: 2rem;
+    display: block;
+    justify-content: center;
+    align-items: center;
+
+}
+.abc h1{
+    padding-top: 3rem;
+}
+.abc div{
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 1rem;
+   margin-left: 15%;
+    margin-right: 15%;
+  
+
+}
+.abc div p{
+    display: flex;
+    justify-content: center;
+  background-color: aliceblue;
+  width: 100%;
+  padding: 1rem;
+}
+.xs{
+    background-color: antiquewhite;
+}
+.vy{
+    background-color: rgb(136, 136, 226);
+}
+.vx{
+    background-color: rgb(153, 225, 153);
+    margin-bottom: 1rem;
+}
+
+footer{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:black ;
+    color: whitesmoke;
+    text-transform: uppercase;
+}
